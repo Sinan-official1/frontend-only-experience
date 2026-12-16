@@ -2,9 +2,10 @@
 
 export const contact = {
   location: "Bengaluru, Karnataka, India",
-  // Phone and LinkedIn are placeholders: replace with Sinan's real details.
+  // LinkedIn is a placeholder: replace with Sinan's real profile.
   email: "sinanofficial596@gmail.com",
-  phone: "+91 00000 00000",
+  phone: "+91 97475 56604",
+  phoneHref: "tel:+919747556604",
   linkedinLabel: "linkedin.com/in/your-profile",
   linkedinUrl: "https://www.linkedin.com/",
 };

@@ -61,7 +61,9 @@ export function Contact({ prefill }: { prefill: ContactPrefill | null }) {
           </li>
           <li className="flex items-center gap-4 rounded-2xl border border-border bg-background p-4">
             <Phone className="size-5 shrink-0 text-primary" />
-            <span className="min-w-0 tabular-nums">{contact.phone}</span>
+            <a href={contact.phoneHref} className="min-w-0 tabular-nums hover:text-primary">
+              {contact.phone}
+            </a>
           </li>
           <li className="flex items-center gap-4 rounded-2xl border border-border bg-background p-4">
             <Linkedin className="size-5 shrink-0 text-primary" />

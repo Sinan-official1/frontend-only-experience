@@ -28,3 +28,11 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+
+- All portfolio copy and contact details live in `src/content/portfolio.ts`; components only render it. Why: one place to update text.
+- Section components live in `src/components/portfolio/`; `src/routes/index.tsx` only composes them and owns URL state. Why: single-page site.
+- Skill and project filters are URL search params on `/`, validated in the route. Why: shareable filter state.
+- No server code, database or auth; the contact form builds a `mailto:` link. Why: the owner wants a frontend-only site.
+- Colors, fonts and shadows are tokens in `src/styles.css`; no hard-coded color utilities in components. Why: one design system.

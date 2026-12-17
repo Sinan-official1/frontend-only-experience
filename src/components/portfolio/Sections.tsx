@@ -212,7 +212,7 @@ export function Roadmap() {
       <ol className="grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
         {roadmap.map((r, i) => (
           <li key={r.step} className="card-lift relative rounded-2xl border border-border bg-card p-5">
-            <span className="inline-flex size-9 items-center justify-center rounded-full bg-ink font-display text-sm font-bold text-ink-foreground tabular-nums">
+            <span className="inline-flex size-9 items-center justify-center rounded-full bg-primary font-display text-sm font-bold text-primary-foreground tabular-nums">
               {i + 1}
             </span>
             <h3 className="mt-4 text-lg font-bold">{r.step}</h3>
@@ -220,7 +220,7 @@ export function Roadmap() {
           </li>
         ))}
       </ol>
-      <ul className="mt-8 flex flex-wrap gap-3 rounded-2xl bg-ink p-5 text-ink-foreground">
+      <ul className="mt-8 flex flex-wrap gap-3 rounded-2xl border border-border bg-ink p-5 text-ink-foreground">
         {trainingFeatures.map((f) => (
           <li
             key={f}
@@ -358,7 +358,7 @@ export function Certifications() {
       <div className="grid gap-6 md:grid-cols-2">
         {education.map((e) => (
           <article key={e.title} className="card-lift flex gap-4 rounded-2xl border border-border bg-card p-6">
-            <span className="inline-flex size-12 shrink-0 items-center justify-center rounded-xl bg-ink text-ink-foreground">
+            <span className="inline-flex size-12 shrink-0 items-center justify-center rounded-xl bg-primary text-primary-foreground">
               <GraduationCap className="size-6" />
             </span>
             <div className="min-w-0">

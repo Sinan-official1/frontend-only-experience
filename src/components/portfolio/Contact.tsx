@@ -167,7 +167,7 @@ export function Contact({ prefill }: { prefill: ContactPrefill | null }) {
 
 export function Footer() {
   return (
-    <footer className="bg-ink text-ink-foreground">
+    <footer className="border-t border-border bg-ink text-ink-foreground">
       <div className="mx-auto flex max-w-6xl flex-col gap-3 px-5 py-10 text-sm sm:flex-row sm:items-center sm:justify-between sm:px-8">
         <p className="font-display text-lg font-extrabold">
           Sinan<span className="text-amber">.</span>

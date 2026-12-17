@@ -14,7 +14,7 @@ export function Hero() {
         aria-hidden="true"
         className="pointer-events-none absolute top-64 left-[-15%] size-[28rem] rounded-full bg-amber-soft blur-3xl"
       />
-      <div className="relative mx-auto grid max-w-6xl items-center gap-14 px-5 pt-14 pb-20 sm:px-8 lg:grid-cols-[1.05fr_0.95fr] lg:pt-20 lg:pb-28">
+      <div className="relative mx-auto grid max-w-6xl items-center gap-14 px-5 pt-14 pb-12 sm:px-8 lg:grid-cols-[1.05fr_0.95fr] lg:pt-20 lg:pb-16">
         <div>
           <p className="inline-flex items-center gap-2 rounded-full border border-border bg-card px-4 py-2 text-xs font-medium text-muted-foreground shadow-card">
             <span className="size-2 shrink-0 rounded-full bg-amber" aria-hidden="true" />
@@ -76,24 +76,28 @@ export function Hero() {
               </p>
             </div>
           </div>
+        </div>
+      </div>
 
-          <div className="relative z-10 mx-4 -mt-6 rounded-2xl border border-border bg-card p-5 shadow-lift sm:absolute sm:top-8 sm:-left-10 sm:mx-0 sm:mt-0 sm:w-64 lg:-left-16">
-            <div className="flex items-center justify-between gap-2">
-              <p className="text-sm font-semibold">Live-campaign KPIs</p>
-              <span className="rounded-full bg-secondary px-2 py-0.5 text-[11px] font-medium text-muted-foreground">
-                Sample
-              </span>
-            </div>
-            <dl className="mt-4 grid grid-cols-2 gap-x-4 gap-y-4">
-              {sampleKpis.map((k) => (
-                <div key={k.label}>
-                  <dt className="text-xs text-muted-foreground">{k.label}</dt>
-                  <dd className="font-display text-xl font-bold tabular-nums">{k.value}</dd>
-                  <dd className="text-[11px] text-muted-foreground">{k.note}</dd>
-                </div>
-              ))}
-            </dl>
+      <div className="relative mx-auto max-w-6xl px-5 pb-20 sm:px-8 lg:pb-28">
+        <div className="rounded-3xl border border-border bg-card p-6 shadow-card sm:p-8">
+          <div className="flex items-center justify-between gap-3">
+            <h2 className="min-w-0 text-sm font-semibold tracking-[0.18em] text-amber-deep uppercase">
+              Live-campaign KPIs
+            </h2>
+            <span className="shrink-0 rounded-full bg-secondary px-2.5 py-1 text-[11px] font-medium text-muted-foreground">
+              Sample
+            </span>
           </div>
+          <dl className="mt-6 grid grid-cols-2 gap-x-6 gap-y-6 lg:grid-cols-4 lg:divide-x lg:divide-border">
+            {sampleKpis.map((k) => (
+              <div key={k.label} className="lg:px-6 lg:first:pl-0">
+                <dt className="text-sm text-muted-foreground">{k.label}</dt>
+                <dd className="mt-1 font-display text-3xl font-bold tabular-nums">{k.value}</dd>
+                <dd className="mt-1 text-xs text-muted-foreground">{k.note}</dd>
+              </div>
+            ))}
+          </dl>
         </div>
       </div>
     </section>
